@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Rossy, con amor</title>
+
+<meta name="description" content="Una página hecha con amor infinito para Rossy 🤍">
+<meta name="theme-color" content="#FFB7C5">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #fffafa;
+  color: #2f2f2f;
+  overflow-x: hidden;
+}
+header {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+  animation: aparecer 2s ease;
+}
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+#nombre-rossy {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #FFB7C5;
+  cursor: pointer;
+}
+.brillo { animation: latido 1.2s ease; }
+@keyframes latido {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.15); }
+  60% { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+#contador {
+  background: rgba(255,183,197,0.2);
+  padding: 1.5rem;
+  border-radius: 20px;
+  margin-top: 2rem;
+}
+.tiempo-unidad { display: inline-block; margin: 0 10px; }
+.tiempo-numero {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #d63384;
+}
+section {
+  padding: 4rem 1.5rem;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+.contenedor-poemas {
+  background: white;
+  padding: 3rem;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  margin-bottom: 3rem;
+}
+.poema-principal {
+  font-size: 1.35rem;
+  line-height: 2;
+  font-style: italic;
+}
+#texto-poema {
+  font-style: italic;
+  font-size: 1.4rem;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.4s ease;
+}
+.btn-amor {
+  background-color: #FFB7C5;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+.btn-amor:hover {
+  background-color: #ff9fb2;
+  transform: scale(1.05);
+}
+.galeria-collage {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+.galeria-collage img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background: #fff;
+  padding: 8px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+.galeria-collage img:hover { transform: scale(1.03); }
+footer {
+  text-align: center;
+  padding: 4rem 1rem;
+  color: #888;
+}
+.corazon-bg {
+  position: fixed;
+  top: -10%;
+  color: rgba(255,183,197,0.4);
+  font-size: 1.5rem;
+  z-index: -1;
+  animation: caer linear forwards;
+}
+@keyframes caer { to { transform: translateY(110vh) rotate(360deg); } }
+</style>
+</head>
+<body>
+
+<header>
+  <h1 id="nombre-rossy">Rossy</h1>
+  <p>Desde que llegaste, mi mundo es mejor.</p>
+  <div id="contador">
+    <p>Llevamos juntos:</p>
+    <div id="reloj"></div>
+  </div>
+</header>
+
+<section>
+  <div class="contenedor-poemas">
+    <h2 style="color:#FFB7C5;">Para ti, Rossy</h2>
+    <p class="poema-principal">
+      Te amo con un amor que no sabe rendirse,<br>
+      con un amor que no huye cuando tiembla,<br>
+      que no se esconde cuando duele,<br>
+      y que se queda… siempre se queda.<br><br>
+
+      Te amo desde lo más simple hasta lo más eterno,<br>
+      desde tus silencios hasta tu risa,<br>
+      desde tus miedos hasta tus sueños,<br>
+      desde tus ojos —donde encontré mi hogar—<br>
+      hasta tu corazón, donde quiero vivir.<br><br>
+
+      No te amo por costumbre,<br>
+      te amo por elección diaria,<br>
+      porque cada mañana vuelvo a decidirte,<br>
+      como se elige lo sagrado,<br>
+      como se cuida lo que no se quiere perder jamás.<br><br>
+
+      Amarte no es un instante,<br>
+      es mi manera de existir,<br>
+      es la forma en la que entiendo el amor,<br>
+      es la respuesta que mi alma buscaba<br>
+      incluso antes de conocerte.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="contenedor-poemas">
+    <p id="texto-poema">Presiona el botón para leer algo que siento por ti…</p>
+    <button class="btn-amor" onclick="nuevoPoema()">Presiona aquí, mi amor 🤍</button>
+  </div>
+</section>
+
+<section>
+  <div class="galeria-collage">
+    <img src="IMG_7876.jpg">
+    <img src="IMG_9594.jpg">
+    <img src="IMG_2039.jpg">
+    <img src="IMG_4846.jpg">
+    <img src="IMG_7870.jpg">
+    <img src="IMG_4328.jpg">
+    <img src="IMG-20251026-WA0038.jpg">
+    <img src="IMG-20251011-WA0026.jpg">
+    <img src="IMG-20250625-WA0075.jpg">
+  </div>
+</section>
+
+<section>
+  <div class="contenedor-poemas">
+    <h2 style="color:#FFB7C5;">Mi promesa para ti</h2>
+    <p class="poema-principal">
+      Te prometo elegirte incluso en los días grises,<br>
+      cuando el mundo pese y el camino canse,<br>
+      prometo quedarme, sostenerte y amarte sin reservas.<br><br>
+
+      Te prometo un amor real,<br>
+      uno que escucha, que cuida, que aprende,<br>
+      que se equivoca y vuelve a intentarlo,<br>
+      uno que no huye, uno que permanece.<br><br>
+
+      Prometo honrar tu corazón,<br>
+      respetar tus sueños,<br>
+      proteger tu paz<br>
+      y caminar contigo, nunca delante ni detrás.<br><br>
+
+      Hoy, mañana y siempre,<br>
+      mientras mi corazón lata,<br>
+      mi amor, mi tiempo y mi vida<br>
+      serán tu hogar.
+    </p>
+  </div>
+</section>
+
+<footer>
+  Para ti, Rossy. Hoy, mañana y siempre. 🤍
+</footer>
+
+<script>
+const fechaInicio = new Date('2025-09-06T00:00:00').getTime();
+setInterval(() => {
+  const d = Date.now() - fechaInicio;
+  document.getElementById('reloj').innerHTML = `
+    <div class="tiempo-unidad"><span class="tiempo-numero">${Math.floor(d/86400000)}</span>días</div>
+    <div class="tiempo-unidad"><span class="tiempo-numero">${Math.floor(d/3600000)%24}</span>hrs</div>
+    <div class="tiempo-unidad"><span class="tiempo-numero">${Math.floor(d/60000)%60}</span>min</div>
+    <div class="tiempo-unidad"><span class="tiempo-numero">${Math.floor(d/1000)%60}</span>seg</div>
+  `;
+},1000);
+
+const poemas = [
+"Eres mi lugar seguro.","Mi alma te reconoce.","Eres mi hoy y todos mis mañanas.",
+"Mi hogar no es un lugar, eres tú.","Siempre te elegiría a ti.","Mi felicidad tiene tu nombre.",
+"Eres mi milagro cotidiano.","Donde tú vayas, iré yo.","Amarte es mi forma favorita de existir.",
+"Eres mi calma.","Eres mi paz.","Eres mi mejor historia.","Eres mi bendición diaria.",
+"Te amo sin medida.","Mi corazón te pertenece.","Eres mi siempre.",
+"Eres mi elección diaria.","Eres mi amor verdadero.","Eres mi todo.",
+"Eres mi esperanza.","Eres mi razón.","Eres mi sueño despierto.",
+"Eres mi lugar feliz.","Eres mi alegría constante.","Eres mi historia favorita.",
+"Eres mi corazón.","Eres mi vida.","Eres mi amor infinito.",
+"Te elegiría en todas las vidas.","Eres mi respuesta favorita.",
+"Eres el abrazo que necesito.","Mi alma sonríe contigo.",
+"Eres la promesa que quiero cumplir.","Amarte es mi privilegio.",
+"Eres mi oración contestada.","Eres mi destino elegido.",
+"Eres mi casualidad más bonita.","Eres mi certeza.",
+"Eres mi refugio eterno.","Eres mi sol en días nublados.",
+"Eres mi verdad más hermosa.","Eres mi latido favorito.",
+"Eres mi fe en el amor.","Eres mi siempre incluso en silencio.",
+"Eres mi razón para creer.","Eres mi paz en medio del caos.",
+"Eres mi bendición más grande.","Eres mi amor sin final."
+];
+
+let disponibles = [...poemas];
+function nuevoPoema() {
+  const el = document.getElementById('texto-poema');
+  el.style.opacity = 0;
+  setTimeout(() => {
+    if (!disponibles.length) disponibles = [...poemas];
+    el.innerText = `"${disponibles.splice(Math.floor(Math.random()*disponibles.length),1)[0]}"`;
+    el.style.opacity = 1;
+  }, 300);
+}
+
+setInterval(() => {
+  const c = document.createElement('div');
+  c.className = 'corazon-bg';
+  c.innerHTML = '❤';
+  c.style.left = Math.random()*100+'vw';
+  c.style.animationDuration = Math.random()*3+4+'s';
+  document.body.appendChild(c);
+  setTimeout(()=>c.remove(),6000);
+},500);
+</script>
+
+</body>
+</html>
